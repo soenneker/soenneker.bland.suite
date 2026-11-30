@@ -46,6 +46,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Bland.Calls" Version="11.0.1941" />
+        <PackageReference Include="Soenneker.Bland.Calls" Version="11.0.1942" />
     </ItemGroup>
 </Project>
